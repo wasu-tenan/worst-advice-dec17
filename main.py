@@ -1,3 +1,4 @@
+# Worst advice confessed in one line: cheap shortcut, flooded rooms, koi.
 import os
 
 LINE = (
